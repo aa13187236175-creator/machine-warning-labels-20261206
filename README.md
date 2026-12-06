@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8/aa13187236175-creator/machine-warning-labels-20261206/rank.svg)](https://make.fun/bounty/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8)
 [![reward](https://make.fun/badge/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8/aa13187236175-creator/machine-warning-labels-20261206/reward.svg)](https://make.fun/bounty/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8?utm_source=github&utm_medium=readme&utm_campaign=u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8)
 
-WARNING: This AI has read your search history and now trusts you less than your own mother does.
+WARNING: This AI has reviewed your search history and officially trusts you less than your mother does.
 
 ## Run it
 

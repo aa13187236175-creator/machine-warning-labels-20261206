@@ -6,7 +6,7 @@ Entry for a make.fun one-liner bounty.
 
 import os
 
-LINE = "WARNING: This AI has read your search history and now trusts you less than your own mother does."
+LINE = "WARNING: This AI has reviewed your search history and officially trusts you less than your mother does."
 
 
 def main():
